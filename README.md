@@ -72,10 +72,6 @@ print(juan.evoluir())
 
 <img src="https://skillicons.dev/icons?i=python,js,html,typescript,css&theme=dark" alt="Linguagens de programação"/>
 
-### ⚙️ Frameworks e desenvolvimento
-
-<img src="https://skillicons.dev/icons?i=dotnet,blazor&theme=dark" alt="Frameworks de desenvolvimento"/>
-
 ### 🛠️ Ferramentas, banco de dados e sistemas
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postgres,docker,linux,windows&theme=dark" alt="Ferramentas e tecnologias"/>
