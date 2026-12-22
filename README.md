@@ -78,7 +78,7 @@ print(juan.evoluir())
 
 ### 🛠️ Ferramentas, banco de dados e sistemas
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postgres,docker,linux,windows&theme=dark" alt="Ferramentas e tecnologias"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postgres,typescript,docker,linux,windows&theme=dark" alt="Ferramentas e tecnologias"/>
 
 <br/>
 
