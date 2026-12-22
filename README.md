@@ -107,47 +107,6 @@ print(juan.evoluir())
 
 ---
 
-## `04` // Contribution snake 🐍
-
-<div align="center">
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jlmzin/jlmzin/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jlmzin/jlmzin/output/github-contribution-grid-snake.svg"/>
-    <img alt="Animação da cobrinha no gráfico de contribuições" src="https://raw.githubusercontent.com/jlmzin/jlmzin/output/github-contribution-grid-snake.svg" width="100%"/>
-  </picture>
-
-</div>
-
----
-
-## `05` // Projetos em destaque
-
-<div align="center">
-
-  <a href="https://github.com/jlmzin/afya-admin">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=jlmzin&repo=afya-admin&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF" alt="Afya Admin"/>
-  </a>
-
-</div>
-
-<div align="center">
-
-  <a href="https://github.com/jlmzin?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORAR-TODOS%20OS%20PROJETOS-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="Todos os projetos"/>
-  </a>
-
-</div>
-
-### 🔭 Atualmente trabalhando para evoluir em
-
-- Desenvolvimento de dashboards e aplicações web com **Blazor, C# e .NET**.
-- Programação com **Python e Java**.
-- Banco de dados e integração de aplicações.
-- Infraestrutura, redes, manutenção e diagnóstico de problemas de TI.
-
----
-
 ## `06` // Roadmap de aprendizado
 
 <div align="center">
