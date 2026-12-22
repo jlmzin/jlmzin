@@ -43,7 +43,7 @@ class Desenvolvedor:
     area = "Ciência da Computação"
     atuacao = "Infraestrutura & Redes"
 
-    tecnologias = ["Python", "C#", ".NET"]
+    tecnologias = ["Python", "typescript", "css", "JavaScript", ".NET"]
 
     def evoluir(self):
         return "Aprender. Codar. Evoluir. 🚀"
