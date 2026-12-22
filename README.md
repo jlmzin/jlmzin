@@ -83,8 +83,6 @@ print(juan.evoluir())
 <br/>
 
 <img src="https://img.shields.io/badge/LEARNING-PYTHON-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/LEARNING-JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/LEARNING-C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
 <img src="https://img.shields.io/badge/TOOLS-GIT-F05032?style=flat-square&logo=git&logoColor=white"/>
 
 </div>
