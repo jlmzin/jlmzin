@@ -107,25 +107,7 @@ print(juan.evoluir())
 
 ---
 
-## `06` // Roadmap de aprendizado
-
-<div align="center">
-
-| Área | Objetivo |
-|:---|:---|
-| 🐍 Python | Evoluir em lógica, automação e aplicações |
-| ☕ Java | Praticar orientação a objetos e desenvolvimento |
-| 💜 C# / .NET | Construir aplicações e APIs |
-| 🌐 Desenvolvimento Web | Aprimorar HTML, CSS e JavaScript |
-| 🗄️ Banco de dados | Praticar SQL e modelagem de dados |
-| 🐳 Docker | Aprender conteinerização e ambientes de desenvolvimento |
-| 🔧 Infraestrutura | Aprofundar redes, sistemas e suporte técnico |
-
-</div>
-
----
-
-## `07` // Vamos nos conectar?
+## `03` // Vamos nos conectar?
 
 <div align="center">
 
